@@ -10,3 +10,13 @@ Prototype 1 Questions
 
 4: How would you improve the experience?
 
+
+
+
+Design Journal
+
+- Attempted to Create a rather dark and ominous environment, simple but effective
+- Mix of rigid body and LookAt script causes a jitter in Cylinder GameObjects - kind of a good representation of curious fear?
+- Emissions ineffective on Red Plane. 
+- Rigid Body allows for non-collision of Cylinder GameObjects
+
